@@ -1,0 +1,26 @@
+
+main{line-height:1.7}
+nav,.pair,.sounds{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{font-size:14px;color:#536F59}
+section{margin:24px 0;padding:clamp(18px,4vw,38px);background:white;border-radius:24px}
+h1,h2,p{margin:0 0 10px}
+h1,h2,strong,small{color:#415f48}
+small{font-weight:bold;letter-spacing:1px}
+.hero{background:#e7ede5;text-align:center}
+.pair>* ,button{flex:1;min-width:0}
+b{display:block;font-size:clamp(78px,13vw,124px);line-height:1.2;color:#405e48}
+figure{margin:0;background:#fffaf2;border-radius:18px;padding:12px}
+svg{display:block;width:100%;max-width:220px;margin:auto}
+figcaption,.note{font-size:14px;color:#586458}
+button{font:inherit;font-weight:bold;border:0;border-radius:14px;padding:14px 8px;background:#47684f;color:white;cursor:pointer}
+button:hover,button.playing{background:#294632}
+button:disabled{background:#f7faf6;color:#697669;cursor:default}
+.sounds{margin:24px 0 10px}
+.note{margin:0}
+.word{background:#faf6ed;text-align:center;border-radius:16px;padding:16px 0}
+.word strong{display:block;font-size:34px}
+em{font-style:normal;color:#a3472c}
+.hook{background:#fae8d8}
+.hook svg{max-width:380px;margin:18px auto;border-radius:18px;background:#fffaf2}
+section>:last-child{margin-bottom:0}
+@media(max-width:600px){.sounds{display:grid;grid-template-columns:1fr}.hero .pair{flex-direction:column}figure{width:100%}nav{font-size:12px}}

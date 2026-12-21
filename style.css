@@ -1,0 +1,345 @@
+
+/* 1. 全局基础设置 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Arial", "PingFang SC", sans-serif;
+    background-color: #F8F6F0;
+    color: #343C35;
+}
+
+/* 2. 顶部品牌区域 */
+header {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #E7EDE5;
+}
+
+header h1 {
+    color: #536F59;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #69766B;
+    font-size: 16px;
+}
+
+/* 3. 欢迎区域 */
+.welcome {
+    text-align: center;
+    padding: 60px 20px 45px;
+}
+
+.welcome h2 {
+    color: #536F59;
+    font-size: 48px;
+}
+
+.welcome h3 {
+    font-size: 24px;
+}
+
+.welcome p {
+    color: #777F77;
+}
+
+/* 4. 课程区域 */
+.courses {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+.courses h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 5. 课程卡片 */
+.course-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 150px;
+    margin: 1%;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(50, 60, 50, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(50, 60, 50, 0.12);
+}
+
+.course-card h3 {
+    color: #536F59;
+    font-size: 17px;
+}
+
+.course-card p {
+    color: #777F77;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* 6. 页面底部 */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #858B82;
+    font-size: 13px;
+}
+
+/* 7. 手机屏幕适配 */
+@media (max-width: 650px) {
+    .course-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+/* 元音学习页面 */
+
+.lesson-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+.back-link {
+    color: #536F59;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.vowel-section {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.vowel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.vowel-card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 30px;
+    font-size: 42px;
+    color: #536F59;
+    box-shadow: 0 3px 12px rgba(50, 60, 50, 0.06);
+}
+
+.teacher-note {
+    background-color: #E7EDE5;
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 35px;
+}
+
+.teacher-note h2 {
+    color: #536F59;
+    font-size: 20px;
+}
+
+.teacher-note p {
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .vowel-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+a.course-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 元音按钮 */
+
+.vowel-card,
+a.vowel-card {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.vowel-card:hover {
+    transform: translateY(-4px);
+    background-color: #E7EDE5;
+}
+
+.vowel-card:focus-visible {
+    outline: 3px solid #78947B;
+    outline-offset: 3px;
+}
+
+/* 元音发音详情 */
+
+.vowel-detail {
+    margin-top: 25px;
+    padding: 30px;
+    background-color: #E7EDE5;
+    border-radius: 16px;
+    line-height: 1.9;
+    min-height: 130px;
+}
+
+.vowel-detail h3 {
+    color: #536F59;
+    font-size: 28px;
+}
+
+.vowel-detail p {
+    color: #4F5C50;
+}
+
+/* 单个发音课堂页面 */
+
+.pronunciation-hero {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.unit-label,
+.section-label {
+    color: #78917A;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.main-vowel {
+    font-size: 100px;
+    color: #536F59;
+    margin: 15px 0 0;
+}
+
+.vowel-name {
+    color: #69766B;
+    font-size: 20px;
+}
+
+.mouth-image,
+.memory-image {
+    max-width: 600px;
+    min-height: 220px;
+    margin: 30px auto;
+    border-radius: 18px;
+    background-color: #E7EDE5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #536F59;
+}
+
+.mouth-image span,
+.memory-image span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.mouth-image p,
+.memory-image p {
+    font-size: 14px;
+    color: #69766B;
+}
+
+.audio-panel {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(50, 60, 50, 0.06);
+}
+
+.audio-placeholder {
+    border: none;
+    border-radius: 30px;
+    padding: 14px 25px;
+    background-color: #E7EDE5;
+    color: #536F59;
+    font-size: 15px;
+}
+
+.lesson-section {
+    margin: 55px 0;
+}
+
+.lesson-section h2 {
+    color: #536F59;
+    font-size: 25px;
+}
+
+.lesson-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(50, 60, 50, 0.05);
+    line-height: 1.8;
+}
+
+.lesson-card h3 {
+    color: #536F59;
+}
+
+.memory-section {
+    background-color: #F0F1E9;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.coming-soon {
+    color: #899187;
+    font-size: 13px;
+}
+
+.lesson-navigation {
+    text-align: center;
+    padding: 30px;
+}
+
+.lesson-navigation a {
+    color: #536F59;
+    text-decoration: none;
+    font-weight: bold;
+}
+a.vowel-card {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #536F59;
+}
+a.vowel-card {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #536F59;
+    cursor: pointer;
+}
