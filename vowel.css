@@ -24,3 +24,20 @@ em{font-style:normal;color:#a3472c}
 .hook svg{max-width:380px;margin:18px auto;border-radius:18px;background:#fffaf2}
 section>:last-child{margin-bottom:0}
 @media(max-width:600px){.sounds{display:grid;grid-template-columns:1fr}.hero .pair{flex-direction:column}figure{width:100%}nav{font-size:12px}}
+figure .mouths{max-width:420px}
+.stages{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:6px auto 10px;max-width:420px;font-weight:bold;color:#415f48}
+.drama{margin-top:16px}
+
+.dict{display:block;width:fit-content;margin:10px auto 0;padding:7px 12px;border-radius:12px;background:#e2ecdf;color:#35533d;font-weight:bold;font-size:14px;text-decoration:none}.dict:hover,.dict:focus-visible{text-decoration:underline}.sounds .dict{background:white;margin:0 auto;padding:14px}
+
+.practice{display:flex;gap:12px;max-width:420px;margin:12px auto 16px}
+#record{background:#fffaf2;color:#99432e;border:1px solid #c97a65}
+#record.recording{background:#a04432;color:white}
+#cue{min-height:1.7em;margin:12px 0 0}
+#privacy{margin-top:6px;font-size:13px}
+@media(max-width:390px){.practice{flex-direction:column;gap:8px}}
+
+nav.lesson-navigation{padding:16px 0;flex-wrap:wrap;font-size:clamp(14px,4vw,16px)}
+.lesson-navigation a{padding:12px 4px}
+.lesson-navigation a:hover{text-decoration:underline}
+.lesson-navigation a:last-child{margin-left:auto}

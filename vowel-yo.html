@@ -12,23 +12,12 @@
 <h1>从微笑滑到圆唇，读 <span lang="ko">요</span></h1>
 <div class="pair">
 <div><b lang="ko">ㅛ</b>单独读时写作 <strong lang="ko">요</strong></div>
-<figure>
-<svg viewBox="0 0 240 156" role="img" aria-label="结束嘴型 · 双唇收圆">
-<path fill="#f4d4bd" d="M12 0H228Q213 150 120 152Q27 150 12 0"/>
-<path fill="none" stroke="#cb9078" stroke-width="3" stroke-linecap="round" d="M98 14q4 8 11 4q11 8 22 0q7 4 11-4"/>
-<g transform="translate(120 78) scale(.58 .69) translate(-120 -78)"><path fill="#c56860" d="M49 68Q97 27 120 42Q143 27 191 68C171 142 69 142 49 68"/>
-<path fill="#572631" d="M53 68Q120 33 187 68Q168 110 120 110Q72 110 53 68"/>
-<path fill="#fffaf2" d="M77 58Q120 43 163 58L160 65Q120 60 80 65Z"/>
-<path fill="#dc807c" d="M78 98Q96 85 120 90Q144 85 162 98Q120 122 78 98"/>
-</g></svg><figcaption>结束嘴型 · 双唇收圆</figcaption>
-</figure>
 </div>
 <div class="sounds">
-<button data-src="yo165.wav">▶ 词典发音</button>
-<button data-src="yo85.wav">▶ 慢速发音</button>
-<button id="teacher" data-file="ariel-yo.mp3" disabled>Ariel 真人示范 · 待录制</button>
+<button data-src="https://krdicmedia.korean.go.kr/multimedia/multimedia_files/convert/20120331/54351/SND000043054.mp3">▶ 标准发音</button>
+<button data-slow>▶ 慢速发音</button>
 </div>
-<p class="note" id="status" role="status">词典发音暂用韩语合成语音代替，慢速示范也使用合成语音。</p>
+<p class="note" id="status" role="status">原音来自韩国国立国语院《韩国语基础词典》。慢速为原音降速播放。</p>
 </section>
 <section>
 <small>02 / 发音讲解</small>
@@ -37,20 +26,33 @@
 <section>
 <small>03 / 示范单词</small>
 <h2>在单词里找找 ㅛ</h2>
-<p>慢慢读，留意标出的音节。</p>
+<p>打开词典后，点对应单词旁的喇叭听原音。再跟读一遍，留意标出的音节。</p>
 <div class="pair">
-<div class="word"><strong lang="ko"><em>요</em>리</strong>料理</div><div class="word"><strong lang="ko"><em>요</em>가</strong>瑜伽</div></div></section>
+<div class="word"><strong lang="ko"><em>요</em>리</strong>料理<a class="dict" href="https://krdict.korean.go.kr/kor/dicMarinerSearch/search?mainSearchWord=%EC%9A%94%EB%A6%AC" target="_blank" rel="noopener" aria-label="打开韩国语基础词典，听 요리 的发音">词典发音 ↗</a></div><div class="word"><strong lang="ko"><em>요</em>가</strong>瑜伽<a class="dict" href="https://krdict.korean.go.kr/kor/dicMarinerSearch/search?mainSearchWord=%EC%9A%94%EA%B0%80" target="_blank" rel="noopener" aria-label="打开韩国语基础词典，听 요가 的发音">词典发音 ↗</a></div></div></section>
 <section class="hook">
 <small>04 / Ariel 的记忆钩子</small>
-<h2>两棵芽向上长</h2><svg viewBox="0 0 360 216" role="img" aria-label="两棵芽向上长"><g stroke-linecap="round" fill="none"><path stroke="#536f59" stroke-width="17" d="M45 134H208"/><path stroke="#c56860" stroke-width="12" d="M108 134V64M144 134V64"/><path fill="#71996b" d="M108 81q-28-3-27-27q27 2 27 27q0-25 26-30q0 24-26 30"/><path fill="#71996b" d="M144 81q-28-3-27-27q27 2 27 27q0-25 26-30q0 24-26 30"/></g><text x="280" y="144" text-anchor="middle" font-size="96" fill="#536f59" lang="ko">ㅛ</text></svg><p>ㅗ旁边又冒出一棵芽。数到两棵，从微笑的口型滑到圆圆的오。</p></section>
+<h2>两棵芽向上长</h2><p>ㅗ旁边又冒出一棵芽。数到两棵，从微笑的口型滑到圆圆的오。</p></section>
 <section class="hero">
 <small>05 / 跟读</small>
 <h2>再听一次，换你来</h2>
 <p>先听完，注意嘴唇的变化，再模仿一遍。</p>
-<button data-src="yo165.wav" id="repeat">▶ 再听一次 요</button>
+<button id="repeat">▶ 再听一次 요</button>
 <p role="status" id="cue"></p>
+<div class="practice">
+  <button id="record">● 开始录音</button>
+  <button id="playback" disabled>▶ 听我的录音</button>
+</div>
+<p class="note">学习语言，听和说一样重要。自己读一遍，录下来，再和原音对比，听听有没有区别。</p>
+<p class="note" id="privacy">录音仅在本页回放，不会上传。每次最长 15 秒。</p>
 </section>
-<div class="lesson-navigation"><a href="vowel-yu.html">下一课 · ㅠ →</a></div>
+<div class="completion"><div class="unit-progress" aria-live="polite"><span>已完成 · 0 / 10</span><progress aria-label="基础元音学习进度" max="10" value="0"></progress></div>
+<button id="finish">完成本课</button>
+<a id="award" href="celebrate.html" hidden>查看完成纪念页 ✦</a></div>
+<nav class="lesson-navigation" aria-label="课程导航">
+  <a href="vowel-yeo.html">← 上一课 · ㅕ</a>
+  <a href="vowel-yu.html">下一课 · ㅠ →</a>
+</nav>
 </main>
 <script src="vowel.js"></script>
+<script src="progress.js"></script>
 </html>
