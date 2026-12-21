@@ -1,0 +1,154 @@
+:root{--ink:#243d48;--leaf:#216658;--gold:#ffcf54;--cream:#fffbee;--edge:3px solid var(--ink);--block:0 5px var(--ink)}
+body{color:var(--ink);background-color:#eff4d9;background-image:radial-gradient(#cbdcb9 1px,transparent 1px);background-size:16px 16px;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+[hidden],#finish[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:4px solid #b84932;outline-offset:4px}
+.arcade{margin:0;min-height:100svh;display:grid;align-items:center}
+.world{width:min(1040px,94%);margin:auto;padding:18px 0}
+.sky,.portals a,.future span,body section,.completion,.certificate,.vowel-grid a.vowel-card,.groups a.vowel-card{border:var(--edge);box-shadow:var(--block);border-radius:6px;background:var(--cream)}
+.sky{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(#99d9ef,#d6f4e6 79%);border-bottom-width:6px}
+.sky:after{content:"";position:absolute;inset:auto 0 0;height:13px;background:repeating-linear-gradient(90deg,#608e3e 0 14px,#739f49 14px 28px);border-top:7px solid #a8d860;z-index:-2}
+.scenery{background:url(valley.svg) no-repeat bottom right;background-size:contain;position:absolute;inset:0 0 0 36%;z-index:-1}
+.mascot{position:absolute;bottom:4%;right:33%;width:9%;animation:bob 2s steps(2) infinite;image-rendering:pixelated}
+.intro{padding:clamp(22px,4vh,52px) 5% clamp(38px,6vh,62px)}
+.world small,.gamebar,.stars,body section small,.play,.milestone{font-family:ui-monospace,Menlo,monospace;font-weight:bold;letter-spacing:1px}
+.intro h1{font:900 clamp(40px,7.5vh,76px)/.96 Menlo,"Courier New",monospace;letter-spacing:-.055em;margin:14px 0;color:#243d48;text-shadow:3px 3px #fff7cd}
+.intro p{max-width:40%;font-size:16px;font-weight:600;line-height:1.55;margin:14px 0 20px}
+.play,.review,body button,#finish{display:inline-block;padding:11px 20px;border:var(--edge);border-radius:4px;background:var(--gold);box-shadow:0 4px var(--ink);color:var(--ink);font-weight:bold;text-decoration:none;cursor:pointer}
+.play:hover,body button:hover{background:#ffe591;color:var(--ink)}
+.play:active,body button:active{transform:translateY(3px);box-shadow:none}
+.mapTitle,.gamebar,.gamebar a{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mapTitle{margin:clamp(18px,3vh,32px) 0 14px}
+.mapTitle h2{margin:0;font-size:21px}
+.stars{color:var(--ink);background:#ffdf78;border:var(--edge);padding:5px 12px;white-space:nowrap;border-radius:4px}
+.portals,.future{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.portals a{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px;color:inherit;text-decoration:none;padding:clamp(14px,2.4vh,26px)}
+.portals i{background:#bce28b;font:700 36px/1 sans-serif;border:var(--edge);box-shadow:inset 0 -6px #8bc066;padding:17px}
+.portals a:last-child i{background:#fac3a7;box-shadow:inset 0 -6px #e79271}
+.portals h3{margin:4px 0;font-size:22px}
+.portals small{color:#44615d}
+.portals a:hover,.vowel-card:hover{transform:translateY(-3px);background:#fff3bc!important;color:var(--ink)!important}
+.future{grid-template-columns:repeat(4,1fr);margin-top:22px}
+.future span{padding:11px 5px;background:#e2e9d4;color:#536655;border-color:#829580;box-shadow:0 3px #829580;text-align:center;font-weight:600}
+.world footer{padding:17px 0 0;color:#536655}
+body .unit-progress progress{height:13px;border:2px solid var(--ink);border-radius:0;accent-color:#399474}
+body .unit-progress progress::-webkit-progress-value{background:repeating-linear-gradient(90deg,#359971 0 12px,#64c28f 12px 15px);border-radius:0}
+.gamebar{background:var(--ink);color:white;padding:9px max(4%,calc((100% - 860px)/2))}
+.gamebar a{color:#fffbe1;text-decoration:none}
+.gamebar img{width:39px}
+body:not(.arcade) header{padding:16px;background:#bce4cf;border-bottom:var(--edge)}
+body:not(.arcade) header h1{font:900 25px Menlo,monospace;color:var(--ink)}
+body:not(.arcade) header p{display:none}
+body .lesson-content{padding-top:20px}
+body .lesson-content section,body .certificate{margin-top:22px;margin-bottom:25px;padding:clamp(16px,3vw,32px)}
+body .hero,.welcome,.unit-intro{background:#c8ebdf}
+body .hook{background:#ffe2b6}
+body .welcome h2{margin:4px 0;font-size:32px}
+body .welcome p{margin:4px 0;color:#3c594f}
+body .unit-intro{border:var(--edge);box-shadow:var(--block);margin-top:20px;padding:18px}
+body .vowel-section h2{margin:18px auto 8px}
+body .vowel-section h2:first-child{margin-top:0}
+.vowel-grid a.vowel-card,.groups a.vowel-card{background:#e4f1db;padding:28px 6px 12px;position:relative}
+.vowel-card:before{content:attr(data-level);position:absolute;top:8px;left:9px;font:bold 12px Menlo,monospace}
+body a.vowel-card.learned,body .groups a.vowel-card.learned:hover{background:var(--leaf)!important;color:white!important}
+body a.vowel-card.learned:after{content:"★";color:#ffdf64;top:5px}
+body .completion{max-width:650px;margin:30px auto 0;padding:22px 16px}
+.completion h2{font-size:20px;margin:12px auto 18px}
+.options{display:flex;gap:12px;justify-content:center}
+.options button{max-width:130px;font-size:26px}
+.options+p{margin:14px 0 0;color:#934529}
+body button:disabled{opacity:.65;cursor:default;box-shadow:none}
+body .sounds .playing,body article button[aria-pressed=true],body button.playing{background:#216658;color:#fff}
+body .sounds,body .practice{row-gap:16px}
+body .victory img{width:74px}
+body .victory{padding:10px 0}
+.won img{animation:bob .35s steps(3) 4}
+.victory .play{margin-top:8px}
+body .certificate{margin-inline:auto}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@media(min-width:761px) and (max-height:740px){
+.world{padding:10px 0}.intro{padding:18px 4% 34px}.intro h1{font-size:clamp(34px,7vh,50px);margin:7px 0}.intro p{margin:8px 0 12px;font-size:14px}.portals a{padding:10px 16px}.future{margin-top:16px}.future span{padding:7px}.mapTitle{margin:14px 0 9px}.mascot{right:30%;width:8%}.world footer{padding-top:12px}}
+@media(max-width:760px){
+.world{max-width:500px;padding:12px 0}.intro{text-align:center;padding:24px 10px 48%}.intro h1{font-size:43px;margin:10px 0}.intro p{max-width:310px;margin:12px auto;font-size:14px}.scenery{inset:auto 0 0;height:auto;aspect-ratio:200/104}.mascot{right:55%;width:16%}.portals{grid-template-columns:1fr;gap:14px}.portals a{gap:14px;padding:12px}.portals i{padding:12px}.portals h3{font-size:19px}.future{grid-template-columns:1fr 1fr;gap:12px;font-size:14px}.options button{padding-inline:4px}.gamebar{font-size:14px}.gamebar a{gap:5px}.gamebar .stars{padding:5px}.vowel-grid{gap:12px}.groups a.vowel-card{padding-top:34px}.lesson-content .sounds button{padding-inline:7px}}
+@media(prefers-reduced-motion:reduce){.mascot,.won img{animation:none}}
+.intro h1 img{display:block;width:min(44%,56vh,440px)}
+@media(max-width:760px){.intro h1 img{width:82%;margin:auto}}
+body .groups a.vowel-card{padding-top:34px}
+body .hero button.playing{color:white}
+body .certificate .review{display:block;margin:16px auto}
+
+.world .brand{font:600 14px/1.4 Menlo,monospace;color:#4c665c;letter-spacing:.05em;margin:0 0 10px 2px}
+.world .intro h1{font:900 clamp(34px,min(5.4vw,6.9vh),64px)/1.22 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.015em;margin:12px 0}
+.intro h1 span{color:#a43d32;text-shadow:3px 3px #ffe6ab}
+.world .intro p{margin:10px 0 18px}
+.world .mascot{width:min(12%,15vh);right:33%;bottom:3%}
+.gamebar img,.victory img{image-rendering:pixelated;filter:drop-shadow(1px 1px 0 #fff7dc) drop-shadow(-1px -1px 0 #fff7dc)}
+@media(min-width:761px) and (max-height:760px){
+.world{padding:8px 0}.world .brand{margin-bottom:6px}
+.world .intro{padding:14px 4% 32px}
+.world .intro h1{margin:6px 0;font-size:clamp(30px,5.9vh,44px)}
+.world .intro p{margin:6px 0 12px}
+}
+@media(max-width:760px){
+.world .brand{text-align:center;font-size:13px}
+.world .intro h1{font-size:clamp(32px,10vw,46px)}
+.world .mascot{width:21%;right:53%}
+.world .intro small{font-size:12px}
+}
+@media (pointer:fine){
+html,body,body *{cursor:url("paw.svg") 11 2,auto}
+body :is(a,button,select,summary),body a *{cursor:url("paw.svg") 11 2,pointer}
+body input{cursor:text}
+}
+.account-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.account-top .brand{margin:0}
+body .account-btn{padding:6px 12px;font-size:14px;background:#fffbee;box-shadow:0 3px var(--ink);max-width:55%;overflow-wrap:anywhere}
+#profile{width:min(390px,92vw);color:var(--ink);background:var(--cream);border:var(--edge);border-radius:6px;box-shadow:6px 6px var(--ink);padding:22px}
+#profile::backdrop{background:#172b3ab0}
+#profile h2{margin:0;overflow-wrap:anywhere}
+#profile p{font-size:14px;line-height:1.6}
+#profile input{display:block;width:100%;margin:6px 0 14px;padding:10px;border:2px solid var(--ink);font-size:16px}
+#profile button{padding:9px 14px;margin:4px 6px 8px 0}
+#profile [role=status],.save-error{color:#993c29}
+#profile .dismiss{float:right;padding:4px 9px;margin:0}
+
+/* 袜袜的冒险 · 标题画面 */
+.arcade{background:#fffaf6}
+.world .brand{text-align:center;font-size:13px;color:#695b74;letter-spacing:1.6px}
+.world .sky{height:clamp(310px,49vh,520px);background:#9dcff1;border:0;box-shadow:0 5px #80b7c6;border-radius:24px;isolation:isolate}
+.world .sky:after{content:none}
+.meadow{position:absolute;inset:0;background:url(quest.svg) center/100% 100% no-repeat;z-index:-1}
+.friend{position:absolute;left:50%;bottom:31%;height:26%;transform:translateX(-50%)}
+.friend:before{content:'';position:absolute;bottom:1%;left:1%;width:92%;height:9%;border-radius:100%;background:#45b597}
+.friend img{height:100%;animation:bob 2s steps(2) infinite;position:relative;image-rendering:pixelated}
+.translate span:last-child{display:none}
+.translate:is(:hover,:focus-visible,:active) span:first-child{display:none}
+.translate:is(:hover,:focus-visible,:active) span:last-child{display:inline}
+.world .brand{margin:0;text-align:left}
+.accounts{display:flex;gap:10px}
+.accounts .translate{background:#fff9ed;border:2px solid #384e57;border-radius:8px;padding:6px 10px;box-shadow:0 3px #384e57;max-width:none;min-width:82px;font-size:15px}
+.accounts .translate:is(:hover,:focus-visible){background:#ffdfeb}
+.adventure{position:absolute;top:4%;left:50%;margin:0;transform:translateX(-50%);text-align:center;white-space:nowrap;font:1000 clamp(40px,min(7vw,8.9vh),84px)/1.15 "Apple SD Gothic Neo","PingFang SC",sans-serif;color:#fff9dc;letter-spacing:.035em;filter:drop-shadow(0 3px #245759)}
+.adventure span{display:block;-webkit-text-stroke:.115em #338875;paint-order:stroke fill}
+.adventure small{display:block;font:900 .48em/1.45 "Apple SD Gothic Neo","PingFang SC",sans-serif;letter-spacing:.07em;margin-bottom:.12em;-webkit-text-stroke:.17em #285f60}
+.adventure span:last-child,.adventure:is(:hover,:focus,:active) span:first-child{display:none}
+.adventure:is(:hover,:focus,:active) span:last-child{display:block}
+.menu{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);width:clamp(245px,38%,380px)}
+.menu #start{display:grid;place-items:center;color:#fffefa;background:#227965ed;border:3px solid #fffee3;box-shadow:0 5px #245759;border-radius:15px;font:900 clamp(23px,4.2vh,39px)/1.25 "Apple SD Gothic Neo","PingFang SC",sans-serif;padding:.28em 0 .32em;letter-spacing:.055em;text-shadow:2px 2px #cd5379,-2px -2px #cd5379,2px -2px #cd5379,-2px 2px #cd5379;text-decoration:none}
+.menu #start span:before{content:"♥";position:absolute;transform:translateX(-140%);color:#ff5169;text-shadow:1px 2px white}
+.menu #start:is(:hover,:focus-visible){background:#165e50;transform:translateY(-2px)}
+@media(max-width:760px){
+.world .sky{height:clamp(320px,70vw,410px)}
+
+.meadow{background-size:145% 83%;background-position:57% bottom}
+.adventure{top:7%;font-size:clamp(38px,11vw,60px)}
+.friend{height:25%;bottom:30%}
+.accounts{gap:6px}
+.accounts .translate{font-size:13px;min-width:58px;padding:6px}
+.world .brand{font-size:12px;letter-spacing:0}
+}
+@media(max-height:700px) and (min-width:761px){
+.world .sky{height:clamp(268px,45vh,315px)}
+.adventure{font-size:7.9vh}
+.menu #start{font-size:4vh}
+}
+@media(prefers-reduced-motion:reduce){.friend img{animation:none}}

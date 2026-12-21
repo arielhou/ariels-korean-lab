@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 104" shape-rendering="crispEdges">
+<defs>
+<g id="cloud"><path fill="#d7f4e9" d="M0 12h6V6h5V2h13v4h6v4h7v6H0z"/><path fill="#fffdf0" d="M0 10h6V5h6V0h11v5h6v4h6v4H0z"/></g>
+<g id="tree"><path fill="#254850" d="M-2 0v-8h-9v-6h3v-5h3v-7h3v-5h4v5h3v7h3v5h3v6H2v8Z"/><path fill="#34856b" d="M-9-10v-3h3v-5h3v-7h3v-4h1v6h2v5h3v5h3v3Z"/><path fill="#83c669" d="M-8-12v-1h2v-5h3v-7h3v5h-1v4h-3v4Z"/></g>
+<g id="spark" fill="#fffddf"><path d="M0-4h1v3h3v2H1v3H0V1h-3v-2h3Z"/></g>
+<g id="tower"><path fill="#344255" d="M0 0v-26h-2v-4h3v-4h3v-5h3v-9h2v9h3v5h3v4h3v4h-2V0Z"/><path fill="#fff2ce" d="M2-25h12V0H2Z"/><path fill="#e4ad8b" d="M10-25h4V0h-4Z"/><path fill="#f37564" d="M1-28v-1h2v-4h3v-5h4v5h3v4h2v1ZM9-48h10v5H9Z"/><path fill="#344255" d="M6-20h3v6H6Z"/></g>
+<g id="flower"><path fill="#36795f" d="M0 0v-5h1v5Z"/><path fill="#fff3bd" d="M-2-6h5v2h-5zM0-7h1v4H0Z"/><path fill="#ef8354" d="M0-6h1v1H0Z"/></g>
+</defs>
+<circle cx="151" cy="24" r="17" fill="#ffe9a1"/>
+<use href="#cloud" x="8" y="20"/><use href="#cloud" x="79" y="5"/><use href="#cloud" x="165" y="23"/>
+<path fill="#77b9b7" d="M0 76h14V65h12V54h11V44h11V33h13v10h10v10h11v10h12V49h12V39h14V29h13v11h12v11h12v11h43v42H0Z"/>
+<path fill="#eaf6d9" d="M37 44h11V33h13v10h10v8H60v-5h-8v7H37ZM106 39h14V29h13v11h12v8h-16v-6h-9v6h-14Z"/>
+<path fill="#509c83" d="M0 84h24V70h17V60h22v7h18v8h30V64h16v-9h43v8h30v41H0Z"/>
+<use href="#tower" x="137" y="73"/><use href="#tower" x="163" y="73"/>
+<path fill="#344255" d="M149 72V52h5v4h3v-4h4v4h3v-4h4v20Z"/><path fill="#ffdfab" d="M151 58h15v14h-4v-8h-2v-2h-4v2h-2v8h-3Z"/>
+<path fill="#86c55e" d="M0 99h52V87h43V76h28v-6h77v34H0Z"/>
+<path fill="#ffe598" d="M156 70h5v5h-16v5h-14v4h18v6h-20v6h-15v8H92V93h23v-5h15v-2h-12v-7h15v-5h23Z"/>
+<use href="#tree" x="117" y="80"/><use href="#tree" x="189" y="78"/><use href="#tree" x="29" y="98"/><use href="#tree" x="44" y="103"/>
+<use href="#flower" x="56" y="97"/><use href="#flower" x="168" y="86"/><use href="#flower" x="181" y="96"/><use href="#flower" x="108" y="90"/>
+<use href="#spark" x="62" y="17"/><use href="#spark" x="97" y="41"/><use href="#spark" x="188" y="12"/>
+</svg>

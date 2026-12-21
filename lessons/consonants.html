@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="buddy.svg">
+<title>基础辅音 | Ariel’s Korean Lab</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="vowel.css">
+<style>
+.unit-intro{text-align:center;padding:26px 0}
+.unit-intro h1{font-size:clamp(26px,5vw,38px)}
+.unit-intro .unit-progress{max-width:420px;margin:20px auto 6px;text-align:left}
+ .groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.groups .vowel-card{display:grid;justify-items:center;padding:20px 8px;font-size:16px;gap:6px;background:#f4f4eb;position:relative}
+.groups strong{font-size:29px}
+.groups .learned{background:#41654c}
+.groups .learned *{color:white}
+.groups a:hover{outline:2px solid #719679}
+.row,.compare{display:flex;align-items:stretch;justify-content:center;gap:12px}
+.row{margin:20px 0}
+.row div{flex:1;background:#fffaf2;border-radius:16px;padding:12px 0;max-width:240px}
+.row b{font-size:clamp(36px,7vw,68px)}
+.row small{font-size:13px;letter-spacing:0}
+select{font:inherit;color:#36543c;border:1px solid #99b39e;border-radius:8px;padding:4px 12px}
+article{flex:1;min-width:0;max-width:520px;display:flex;flex-direction:column;padding:16px;background:#faf6ed;border-radius:18px}
+article h3{font-size:26px;margin:6px 0;color:#415f48}
+article button{flex:none;margin-bottom:14px}
+article button[aria-pressed=true]{background:#a3472c}
+.hint{border-top:1px solid #e2dace;padding-top:10px}
+.examples{margin-top:auto;text-align:center}
+@media(max-width:740px){.compare{flex-direction:column}.groups{grid-template-columns:1fr}article{max-width:none}.row{gap:6px}.row small{font-size:11px}}
+details{margin:24px 0;color:#536f59;font-size:14px}
+summary{cursor:pointer}
+#award:not([hidden]){display:block;text-align:center}
+@media(max-width:550px){.letters{grid-template-columns:repeat(3,1fr)}.letters .vowel-card{font-size:32px}.word strong{font-size:26px}.dict{font-size:13px;padding:7px}}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px;margin:16px 0}
+.types div{padding:15px;background:#e5f2df;border-radius:9px;line-height:1.7}
+.types strong{display:block;font-size:18px;line-height:1.45;color:#285f53;margin-bottom:5px}
+.tissue-test{margin:24px 0 12px;text-align:center}
+.tissue-test>p{margin:6px auto 12px}
+.tissue-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tissue-strip figure{margin:0;background:#fff5e3;border-radius:12px;padding:8px 0 12px}
+.tissue-strip svg{max-width:250px}
+.tissue-strip figcaption{font-size:15px;color:#285f53;font-weight:600}
+@media(max-width:650px){
+.tissue-strip{grid-template-columns:1fr}
+.tissue-strip figure{display:flex;align-items:center;justify-content:space-evenly}
+.tissue-strip svg{width:55%;margin:0}
+.tissue-strip figcaption{width:38%}
+}
+.echo-set{display:flex;gap:12px;max-width:540px;margin:16px auto}
+body .echo-set button{font-size:22px;padding:10px 4px}
+</style>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main class="lesson-content" id="unit"></main>
+<script src="syllables.js"></script>
+<script src="consonants.js"></script>
+<script src="progress.js"></script>
+</body>
+</html>
